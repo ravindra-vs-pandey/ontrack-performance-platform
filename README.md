@@ -1,89 +1,37 @@
-# OnTrack — Performance Management Portal
+# OnTrack
 
-OnTrack is a role-based performance management system developed for Hackathon Atom Quest 2026. It enables organizations to streamline goal setting, tracking, and evaluation across Employees, Managers, and Admins through a structured and modern platform.
+A role-based performance management portal for employee goals, manager reviews, and organizational analytics. Built for the Atom Quest 2026 hackathon with React, TypeScript, Tailwind CSS, and Supabase.
 
----
+**Live demo:** https://ontrack-drab.vercel.app
 
-## Overview
+## Features
 
-OnTrack provides a centralized system where employees can define goals, managers can review and guide progress, and admins can monitor organizational performance. The platform is designed to simulate a real-world enterprise application with scalable architecture and clean UI.
+- **Employees:** create weighted goals and record quarterly check-ins.
+- **Managers:** review goals, provide feedback, and monitor team progress.
+- **Administrators:** manage users, roles, and performance cycles.
+- Dashboards summarize individual, team, and organization progress.
+- Goal rules enforce a maximum of eight goals, at least 10% weight per goal, and 100% total weight. Submitted goals are locked.
 
----
+## Technology
 
-## Key Features
-
-### Role-Based Access System
-- Three roles: Employee, Manager, Admin
-- Secure authentication using Supabase
-- Role-based routing and dashboards
-
----
-
-### Employee Module
-- Create and manage up to 8 goals
-- Assign weightage (total must equal 100%)
-- Quarterly check-ins with progress tracking
-- Performance dashboard with charts and insights
-- Yellow-themed UI
-
----
-
-### Manager Module
-- Review and approve or reject employee goals
-- Monitor team performance
-- Add comments during check-ins
-- Team analytics and comparison
-- Orange-themed interface
-
----
-
-### Admin Module
-- Manage users and assign roles
-- Configure performance cycles
-- Monitor organization-wide data
-- Access advanced analytics
-- White and black UI with highlight effects
-
----
-
-## UI and Design
-
-- Modern dashboard layout
-- Role-based color themes:
-  - Employee: Yellow
-  - Manager: Orange
-  - Admin: White and Black
-- Card-based UI with shadows and smooth transitions
-- Responsive and clean design
-
----
-
-## Data Visualization
-
-- Line charts for progress tracking
-- Bar charts for comparisons
-- Donut charts for completion percentage
-
----
-
-## Core Business Logic
-
-- Maximum 8 goals per employee
-- Total weightage must equal 100%
-- Minimum 10% per goal
-- Goals are locked after submission
-- Quarterly check-in system enforced
-- Role-based permissions
-
----
-
-## Tech Stack
-
-**Frontend:**
-- React (Vite)
+- React + Vite
+- TypeScript
 - Tailwind CSS
+- Supabase Authentication and database
 
-**Backend:**
-- Supabase (Authentication + Database)
+## Run locally
 
----
+1. Install Node.js and npm.
+2. Clone this repository and run `npm install`.
+3. Add the Supabase URL and anon key to a local `.env` file using the variable names expected by the application. Do not commit real credentials.
+4. Run `npm run dev` and open the local URL printed by Vite.
+
+Review the Supabase schema and policies under `supabase/` before deploying your own instance.
+
+## Project context
+
+Built as a hackathon project with multiple contributors. See the commit history for individual contributions.
+
+## License
+
+MIT
